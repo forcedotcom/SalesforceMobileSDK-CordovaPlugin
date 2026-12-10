@@ -1,8 +1,10 @@
 # Matched iOS source promotion
 
-The Hybrid pod uses an immutable commit, and the companion Package CLI must select the matching immutable plugin commit. Publish the reviewed Hybrid source first, then the plugin that references it, and expose the Package default only after both exact commits are available through their declared upstream Git URLs. Keep the referenced commits reachable. Other SDK pod sources retain their existing release-branch policy; an app's Podfile.lock records the resolved dependency graph.
+On `dev141`, the Hybrid pod follows `branch="dev141"`, alongside the other native SDK pods. The companion Package CLI continues to select a reviewed immutable Plugin commit. An app's `Podfile.lock` records the resolved pod commits; retain those exact revisions with consumer validation results.
 
-Review branches may reference unpublished companion commits. If squash or rebase changes a commit ID, replace the dependent pin with the final upstream ID and repeat fresh-consumer installation through the public Git URLs before promotion. Local source overrides or Git URL mappings verify only the mapped source set and do not establish public availability. Coordinate the development-branch transition so consumers are not exposed to an unmatched intermediate source set.
+Merge coordinated Hybrid changes before promoting the Plugin and Package defaults. Verify a fresh consumer installation through the declared upstream Git URLs and record the actual Hybrid and native SDK revisions. Keep the selected Plugin commit reachable.
+
+Review branches may temporarily reference unpublished companion commits. Before promotion, merge the companion changes and restore the intended release-branch selection. If the Plugin merge changes the commit selected by Package, update Package to the final upstream revision and repeat fresh-consumer installation. Local source overrides or Git URL mappings verify only the mapped source set and do not establish public availability.
 
 ## Parser workflow promotion
 

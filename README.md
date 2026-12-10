@@ -146,7 +146,7 @@ Six plugin modules plus `smartstore.client`, plus six utility modules -- all ser
   ```xml
   <podspec>
     <pods use-frameworks="true">
-      <pod name="SalesforceHybridSDK" git="https://github.com/forcedotcom/SalesforceMobileSDK-iOS-Hybrid" commit="fb880a6c138c1668da8970b164694e1c8d82f67c" />
+      <pod name="SalesforceHybridSDK" git="https://github.com/forcedotcom/SalesforceMobileSDK-iOS-Hybrid" branch="dev141" />
       <pod name="MobileSync" git="https://github.com/forcedotcom/SalesforceMobileSDK-iOS" branch="dev141" />
       ...
     </pods>
@@ -241,10 +241,10 @@ Only edit these files directly in this repository:
    ```
    This updates `package.json`, bumps `SalesforceHybrid:<version>` in `postinstall-android.js`, and switches `plugin.xml` pod references between `branch="dev"` and `tag="v14.0.0"`.
 
-For development builds, `setversion.sh` also replaces the immutable Hybrid commit
-with a branch. Restore the reviewed Hybrid commit and coordinate the matching
-Package plugin pin before publishing; see [matched iOS source
-promotion](docs/hybrid/README.md).
+For development builds on `dev141`, keep the Hybrid pod on `branch="dev141"`,
+alongside the other native SDK pods. Coordinate Package's immutable Plugin pin
+with the reviewed Plugin revision and record resolved pod commits during
+validation; see [matched iOS source promotion](docs/hybrid/README.md).
 
 4. Commit, tag, push:
    ```bash

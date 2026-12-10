@@ -24,6 +24,14 @@ Introduction
 ==
 
 ### What's New in 14.1.0
+MSDK 14.x builds its libraries with AGP 9.1.1 and compile SDK 36. This setting
+does not select the AGP version used by a consuming app.
+
+The transitive biometric dependency declares compile SDK 36.1. AGP 9.1.1 does
+not enforce the minor version, but apps using AGP 9.2 or newer must compile
+with SDK 36.1 or higher, such as SDK 37. MSDK's own upgrade to AGP 9.2 or newer
+is deferred to MSDK 15.0. Minimum and target SDK settings are unchanged.
+
 See [release notes](https://github.com/forcedotcom/SalesforceMobileSDK-Android/releases).
 
 ### Native Applications
@@ -72,6 +80,8 @@ cd SalesforceMobileSDK-Android
 # Run tests
 ./gradlew connectedAndroidTest
 ```
+
+For the CI-compatible, library-specific instrumentation-test shard runners, see [`.github/test-shards/README.md`](.github/test-shards/README.md). These runners require local test credentials and, for Firebase Test Lab, disposable credentials suitable for upload to the test project.
 
 Setting up your Development Environment
 ==

@@ -163,7 +163,7 @@ Maps JavaScript files to Cordova namespaces:
   <!-- CocoaPods dependencies -->
   <podspec>
     <pods use-frameworks="true">
-      <pod name="SalesforceHybridSDK" git="..." commit="fb880a6c138c1668da8970b164694e1c8d82f67c" />
+      <pod name="SalesforceHybridSDK" git="..." branch="dev141" />
       <pod name="MobileSync" git="..." branch="dev141" />
       <!-- ... -->
     </pods>
