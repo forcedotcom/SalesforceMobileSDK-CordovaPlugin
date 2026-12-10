@@ -98,7 +98,7 @@
         <source url="https://www.github.com/forcedotcom/SalesforceMobileSDK-iOS-Specs" />
       </config>
       <pods use-frameworks="true">
-        <pod name="SalesforceHybridSDK" git="https://github.com/forcedotcom/SalesforceMobileSDK-iOS-Hybrid" commit="b9db2c7288309fa9cb6e4479f599de6068d9925a" />
+        <pod name="SalesforceHybridSDK" git="https://github.com/forcedotcom/SalesforceMobileSDK-iOS-Hybrid" branch="dev141" />
         <pod name="MobileSync" git="https://github.com/forcedotcom/SalesforceMobileSDK-iOS" branch="dev141" />
         <pod name="SmartStore" git="https://github.com/forcedotcom/SalesforceMobileSDK-iOS" branch="dev141" />
         <pod name="SalesforceSDKCore" git="https://github.com/forcedotcom/SalesforceMobileSDK-iOS" branch="dev141" />
